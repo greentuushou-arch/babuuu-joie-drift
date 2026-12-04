@@ -385,3 +385,5 @@ br.sp { display: none; }
   border-left: 22px solid #fff; border-top: 14px solid transparent; border-bottom: 14px solid transparent;
 }
 .yt:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.pair figure img { aspect-ratio: auto; }
